@@ -1,0 +1,88 @@
+@font-face {
+  font-family: Avenir;
+  src: url("Avenir-Book.21abf061.ttf");
+  font-weight: 300;
+}
+
+@font-face {
+  font-family: Avenir-Heavy;
+  src: url("Avenir-Heavy.9246a2b0.ttf");
+  font-weight: 900;
+}
+
+html {
+  font-family: Avenir, sans-serif;
+}
+
+.input {
+  box-sizing: border-box;
+  color: #3d4e61;
+  background-color: #0000;
+  border: 0;
+  width: 100%;
+  height: 100%;
+  font-family: Avenir, sans-serif;
+  font-weight: 300;
+}
+
+.first-bar input {
+  font-size: 16px;
+}
+
+.second-bar input {
+  font-size: 14px;
+}
+
+.first-bar {
+  box-sizing: border-box;
+  color: #3d4e61;
+  background: url("Search.f4d21c8a.svg") 25px / 19px no-repeat;
+  border: 1px solid #e1e7ed;
+  border-radius: 4px;
+  align-items: center;
+  width: 100%;
+  height: 70px;
+  margin-top: 20px;
+  padding-left: 60px;
+  font-size: 16px;
+  display: flex;
+  box-shadow: 0 1px 8px #3d4e611a;
+}
+
+.first-bar:hover {
+  box-shadow: 0 3px 8px #3d4e6133;
+}
+
+.first-bar input:focus {
+  background: linear-gradient(#fff 0%, #f6f6f7 100%);
+  border: 1px solid #e1e7ed;
+  outline: none;
+  font-family: Avenir-Heavy, sans-serif;
+}
+
+.second-bar {
+  box-sizing: border-box;
+  color: #3d4e61;
+  background: url("Search.f4d21c8a.svg") 12px / 11px no-repeat;
+  border: 1px solid #e1e7ed;
+  border-radius: 4px;
+  width: 100%;
+  height: 42px;
+  margin-top: 20px;
+  padding-left: 31px;
+  font-size: 14px;
+  display: flex;
+  box-shadow: 0 1px 8px #3d4e611a;
+}
+
+.second-bar:hover {
+  box-shadow: 0 3px 8px #3d4e6133;
+}
+
+.second-bar input:focus {
+  background: linear-gradient(#fff 0%, #f6f6f7 100%);
+  border: 1px solid #e1e7ed;
+  outline: none;
+  font-family: Avenir-Heavy, sans-serif;
+}
+/*# sourceMappingURL=index.2cdaf7bc.css.map */
